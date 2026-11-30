@@ -1,21 +1,13 @@
-﻿# sorteanalisada
+﻿# paginas-web
 
 Repositório estático publicado via **GitHub Pages**, utilizado para hospedar páginas HTML, testes front-end, currículo e materiais de apoio.
 
 ## Acesso via GitHub Pages
 * Página principal: `https://ronaldoleite-tech.github.io/sorteanalisada/`
-* Páginas ou arquivos adicionais: `https://ronaldoleite-tech.github.io/sorteanalisada/<caminho-do-arquivo>.html`
+* Páginas ou arquivos adicionais: `https://ronaldoleite-tech.github.io/paginas-web/<caminho-do-arquivo>.html`
 
 ## Arquivos na Raiz
 * `index.html` — Página inicial publicada.
 * `sitemap.xml` — Mapa de URLs.
 * `.well-known/` — Arquivos de verificação/configuração.
 * `.nojekyll` — Desativa o processamento padrão do Jekyll no GitHub Pages.
-```[cite: 29, 30]
-
-### Sugestão para o **About** no GitHub
-* **Description:** `Espaço de hospedagem estática via GitHub Pages para páginas HTML, testes e currículo.`
-* **Website:** `[https://ronaldoleite-tech.github.io/sorteanalisada/](https://ronaldoleite-tech.github.io/sorteanalisada/)`
-* **Topics:** `github-pages`, `html`, `css`, `static-site`
-
-Qual é o próximo repositório que você quer que a gente analise — por exemplo, `sorteanalisada-policies`[cite: 19]?
