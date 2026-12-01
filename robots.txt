@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
-Disallow: /api/
 
-Sitemap: https://ronaldoleite-tech.github.io/paginas-web/sitemap.xml
+Sitemap: https://ronaldoleite-tech.github.io/sitemap.xml
